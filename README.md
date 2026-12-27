@@ -7,3 +7,7 @@ It has a navigation bar, a featured games slider layout and a game catalogue wit
 ## Run
 
 Open `index.html` in a browser.
+
+---
+
+[My portfolio](https://portfolio-lac-omega-lepimsczrp.vercel.app/) | [GitHub](https://github.com/NoobCrow) | [LinkedIn](https://linkedin.com/in/labibfarhan)
